@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map of Small Businesses in Iowa City | Linden &amp; Larch</title>
+<meta name="description" content="See a map of the small businesses that make Iowa City, with 13 featured local businesses across downtown, the Northside, and more."><style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;line-height:1.65;color:#1f2a24;background:#faf6ee}
+a{color:#2f5d46}
+a:hover{color:#c8553d}
+.notice{background:#fff3cd;border-bottom:2px solid #e0c46c;padding:.6rem 1rem;font:.85rem/1.4 Arial,Helvetica,sans-serif;text-align:center;color:#3d3200}
+.site-header{background:#2f5d46;color:#fff;padding:1.25rem 1rem .5rem;text-align:center}
+.brand{font-size:1.7rem;font-weight:bold;margin:0}
+.tagline{margin:.2rem 0 .8rem;font-size:.95rem;opacity:.92}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem}
+nav a{display:block;padding:.55rem .85rem;color:#fff;text-decoration:none;font:.95rem Arial,Helvetica,sans-serif;border-radius:4px 4px 0 0}
+nav a:hover,nav a[aria-current="page"]{background:#faf6ee;color:#2f5d46}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1rem 2rem}
+h1{font-size:1.9rem;line-height:1.25;color:#2f5d46;margin-top:.5rem}
+h2{font-size:1.4rem;color:#2f5d46;border-bottom:2px solid #ddd5c4;padding-bottom:.25rem;margin-top:2rem}
+h3{font-size:1.15rem;margin:1.2rem 0 .2rem}
+.lead{font-size:1.15rem}
+.card-grid{display:grid;gap:1rem;grid-template-columns:1fr}
+.card{background:#fff;border:1px solid #ddd5c4;border-radius:8px;padding:1rem}
+.card h3{margin-top:0}
+.tip{background:#eef4ef;border-left:5px solid #2f5d46;padding:.8rem 1rem;margin:1.2rem 0}
+.byline{font:.9rem Arial,Helvetica,sans-serif;color:#5a5f58}
+footer{background:#1f2a24;color:#eee;padding:1.5rem 1rem;text-align:center;font:.9rem/1.5 Arial,Helvetica,sans-serif}
+footer p{max-width:46rem;margin:.5rem auto}
+@media(min-width:700px){.card-grid{grid-template-columns:repeat(3,1fr)}h1{font-size:2.3rem}}
+
+/* Map styles (used only on this page) */
+.map-wrap{background:#fff;border:1px solid #ddd5c4;border-radius:8px;padding:.5rem;margin:1rem 0 .5rem}
+.map-wrap svg{display:block;width:100%;max-width:540px;height:auto;margin:0 auto;border-radius:6px}
+.street-bg{fill:#fbf8f1}
+.bank{fill:#cfe3c4}
+.river{fill:none;stroke:#9fcbe3;stroke-width:28;stroke-linecap:round}
+.river-label{font:italic 12px Georgia,serif;fill:#1f5a7a;text-anchor:middle}
+.b-land{fill:#ebe6d8;stroke:#d9d1bc;stroke-width:.8}
+.b-down{fill:#f4d8c0;stroke:#dcbd9f;stroke-width:.8}
+.b-north{fill:#d9e6f0;stroke:#b9cddb;stroke-width:.8}
+.b-south{fill:#e6dff0;stroke:#cbbfde;stroke-width:.8}
+.b-river{fill:#d7ead9;stroke:#b3d3b8;stroke-width:.8}
+.district{fill:none;stroke:#6f7f73;stroke-width:1.5;stroke-dasharray:5 4}
+.park{fill:#b9dba6;stroke:#97c183;stroke-width:1}
+.park-label{font:italic 9px Arial,Helvetica,sans-serif;fill:#2f6322;text-anchor:middle}
+.road{fill:#fff3c9;stroke:#e0c46b;stroke-width:1}
+.mall{fill:#f7e2ae;stroke:#d6b45d;stroke-width:1}
+.mall-label{font:bold 10.5px Arial,Helvetica,sans-serif;fill:#6b4f12;text-anchor:middle}
+.street-label{font:9px Arial,Helvetica,sans-serif;fill:#6b5d2a;text-anchor:middle}
+.zone-label{font:bold 12px Arial,Helvetica,sans-serif;letter-spacing:.06em;fill:#26402f;text-anchor:middle;stroke:#fff;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round}
+.compass-ring{fill:#fff;stroke:#a89f88;stroke-width:1}
+.compass-arrow{fill:#1f2a24}
+.compass-n{font:bold 9px Arial,Helvetica,sans-serif;fill:#1f2a24;text-anchor:middle}
+.pin{fill:#c8553d;stroke:#fff;stroke-width:1.5}
+.pin-num{font:bold 12px Arial,Helvetica,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:central}
+.map-note{font:.85rem/1.5 Arial,Helvetica,sans-serif;color:#5a5f58;margin:.3rem 0 0}
+.key{list-style:none;padding:0;margin:0}
+.key li{display:flex;gap:.7rem;align-items:flex-start;margin:.7rem 0}
+.num{flex:0 0 1.9rem;height:1.9rem;border-radius:50%;background:#c8553d;color:#fff;font:bold .85rem Arial,Helvetica,sans-serif;display:flex;align-items:center;justify-content:center;margin-top:.15rem}
+</style>
+</head>
+<body>
+
+<div class="notice" role="note">This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.</div>
+
+<header class="site-header">
+  <p class="brand">Linden &amp; Larch</p>
+  <p class="tagline">Your guide to small businesses in Iowa City, Iowa</p>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="iowa-city-small-business.html">Local Culture &amp; Community</a></li>
+      <li><a href="small-business-saturday-near-me.html">Small Business Saturday</a></li>
+      <li><a href="locally-owned-stores-downtown-iowa-city.html">Downtown Stores</a></li>
+      <li><a href="map-of-small-businesses-iowa-city.html" aria-current="page">Neighborhood Map</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h1>Map of Small Businesses in Iowa City</h1>
+  <p class="byline">By Dev Raman and Marlene Okafor</p>
+  <p class="lead">Wondering where the independent shops, cafés, and studios are? This map shows the Iowa City small businesses we feature, grouped by neighborhood so you can see at a glance which ones sit close together and which are worth a short trip across town.</p>
+
+  <h2>The Map</h2>
+  <div class="map-wrap">
+    <svg viewBox="0 0 440 500" role="img" aria-labelledby="map-title map-desc">
+      <title id="map-title">Simplified map of small businesses in Iowa City</title>
+      <desc id="map-desc">A schematic street-grid map showing thirteen numbered small businesses across four areas: Downtown with eight, the Northside with one, Near Southside with two, and Riverfront Crossings with two. The Iowa River runs along the left edge.</desc>
+
+      <defs>
+        <pattern id="p-land" width="60" height="50" patternUnits="userSpaceOnUse"><rect class="b-land" x="6" y="6" width="48" height="38" rx="3"/></pattern>
+        <pattern id="p-down" width="60" height="50" patternUnits="userSpaceOnUse"><rect class="b-down" x="6" y="6" width="48" height="38" rx="3"/></pattern>
+        <pattern id="p-north" width="60" height="50" patternUnits="userSpaceOnUse"><rect class="b-north" x="6" y="6" width="48" height="38" rx="3"/></pattern>
+        <pattern id="p-south" width="60" height="50" patternUnits="userSpaceOnUse"><rect class="b-south" x="6" y="6" width="48" height="38" rx="3"/></pattern>
+        <pattern id="p-river" width="60" height="50" patternUnits="userSpaceOnUse"><rect class="b-river" x="6" y="6" width="48" height="38" rx="3"/></pattern>
+        <path id="pin-shape" d="M0 0 C-3 -7 -11 -12 -11 -19 A11 11 0 1 1 11 -19 C11 -12 3 -7 0 0 Z"/>
+      </defs>
+
+      <rect class="street-bg" x="0" y="0" width="440" height="500"/>
+      <rect class="bank" x="0" y="0" width="60" height="500"/>
+      <rect x="60" y="0" width="380" height="500" fill="url(#p-land)"/>
+
+      <rect x="120" y="200" width="240" height="150" fill="url(#p-down)"/>
+      <rect x="240" y="50" width="180" height="100" fill="url(#p-north)"/>
+      <rect x="60" y="350" width="180" height="150" fill="url(#p-south)"/>
+      <rect x="300" y="350" width="120" height="150" fill="url(#p-river)"/>
+
+      <rect class="district" x="120" y="200" width="240" height="150" rx="6"/>
+      <rect class="district" x="240" y="50" width="180" height="100" rx="6"/>
+      <rect class="district" x="60" y="350" width="180" height="150" rx="6"/>
+      <rect class="district" x="300" y="350" width="120" height="150" rx="6"/>
+
+      <rect class="park" x="366" y="56" width="48" height="38" rx="3"/>
+      <text class="park-label" x="390" y="79">Park</text>
+      <rect class="park" x="306" y="306" width="48" height="38" rx="3"/>
+      <text class="park-label" x="330" y="329">Park</text>
+
+      <path class="river" d="M24 0 C10 115 48 210 26 320 S20 440 30 500"/>
+      <text class="river-label" x="37" y="255" transform="rotate(-90 37 255)">Iowa River</text>
+
+      <rect class="road" x="0" y="193" width="440" height="14"/>
+      <rect class="road" x="0" y="343" width="440" height="14"/>
+      <rect class="road" x="233" y="0" width="14" height="500"/>
+
+      <rect class="mall" x="120" y="241" width="240" height="18" rx="3"/>
+      <text class="mall-label" x="300" y="254.5">Pedestrian Mall</text>
+
+      <text class="street-label" x="395" y="203.3">Mill Street</text>
+      <text class="street-label" x="110" y="353.3">Linden Avenue</text>
+      <text class="street-label" x="243" y="445" transform="rotate(-90 243 445)">Larch Street</text>
+
+      <text class="zone-label" x="180" y="328">DOWNTOWN</text>
+      <text class="zone-label" x="300" y="78">NORTHSIDE</text>
+      <text class="zone-label" x="150" y="374">NEAR SOUTHSIDE</text>
+      <text class="zone-label" x="360" y="366">RIVERFRONT</text>
+      <text class="zone-label" x="360" y="380">CROSSINGS</text>
+
+      <circle class="compass-ring" cx="410" cy="28" r="15"/>
+      <path class="compass-arrow" d="M410 16 L414 30 L410 27 L406 30 Z"/>
+      <text class="compass-n" x="410" y="40">N</text>
+
+      <use href="#pin-shape" class="pin" x="150" y="237"/><text class="pin-num" x="150" y="218">1</text>
+      <use href="#pin-shape" class="pin" x="210" y="237"/><text class="pin-num" x="210" y="218">2</text>
+      <use href="#pin-shape" class="pin" x="270" y="237"/><text class="pin-num" x="270" y="218">3</text>
+      <use href="#pin-shape" class="pin" x="330" y="237"/><text class="pin-num" x="330" y="218">4</text>
+      <use href="#pin-shape" class="pin" x="150" y="289"/><text class="pin-num" x="150" y="270">5</text>
+      <use href="#pin-shape" class="pin" x="210" y="289"/><text class="pin-num" x="210" y="270">6</text>
+      <use href="#pin-shape" class="pin" x="270" y="289"/><text class="pin-num" x="270" y="270">7</text>
+      <use href="#pin-shape" class="pin" x="330" y="289"/><text class="pin-num" x="330" y="270">8</text>
+      <use href="#pin-shape" class="pin" x="330" y="137"/><text class="pin-num" x="330" y="118">9</text>
+      <use href="#pin-shape" class="pin" x="150" y="437"/><text class="pin-num" x="150" y="418">10</text>
+      <use href="#pin-shape" class="pin" x="210" y="437"/><text class="pin-num" x="210" y="418">11</text>
+      <use href="#pin-shape" class="pin" x="330" y="437"/><text class="pin-num" x="330" y="418">12</text>
+      <use href="#pin-shape" class="pin" x="390" y="437"/><text class="pin-num" x="390" y="418">13</text>
+    </svg>
+  </div>
+  <p class="map-note">This is a simplified diagram, not drawn to scale. It shows how the neighborhoods relate to one another, not exact street layouts or walking distances.</p>
+
+  <h2>Map Key</h2>
+
+  <h3>Downtown</h3>
+  <ul class="key">
+    <li><span class="num">1</span><div><strong>Hollow Oak Books</strong><br>Used and new books, plus a strong poetry shelf.</div></li>
+    <li><span class="num">2</span><div><strong>Cobblestone Coffee Roasters</strong><br>Small-batch coffee roasted every Tuesday and Friday.</div></li>
+    <li><span class="num">3</span><div><strong>Fieldhouse Threads</strong><br>Locally printed everyday and game-day apparel.</div></li>
+    <li><span class="num">4</span><div><strong>Marigold &amp; Moss</strong><br>Hardy houseplants and gifts, with care notes on every pot.</div></li>
+    <li><span class="num">5</span><div><strong>Paper Wren Stationery</strong><br>Letterpress cards, planners, and wrapping paper.</div></li>
+    <li><span class="num">6</span><div><strong>Second Chorus Records</strong><br>Vinyl in jazz, folk, indie, and classic rock.</div></li>
+    <li><span class="num">7</span><div><strong>Sugar Maple Candy Counter</strong><br>Hand-pulled taffy, chocolate pretzels, and seasonal fudge.</div></li>
+    <li><span class="num">8</span><div><strong>Juniper &amp; Ash Vintage</strong><br>Curated vintage coats, denim, and knitwear.</div></li>
+  </ul>
+
+  <h3>Northside</h3>
+  <ul class="key">
+    <li><span class="num">9</span><div><strong>Pennycress Bakery</strong><br>Cardamom morning buns and sourdough that sells out early.</div></li>
+  </ul>
+
+  <h3>Near Southside</h3>
+  <ul class="key">
+    <li><span class="num">10</span><div><strong>Riverbend Hardware</strong><br>A family-run hardware store with key cutting and pipe repair.</div></li>
+    <li><span class="num">11</span><div><strong>Needle &amp; Nettle Fabric Studio</strong><br>Fabric by the yard and beginner sewing classes.</div></li>
+  </ul>
+
+  <h3>Riverfront Crossings</h3>
+  <ul class="key">
+    <li><span class="num">12</span><div><strong>Copperline Taproom</strong><br>Beer from a team of Iowa homebrewers turned professionals.</div></li>
+    <li><span class="num">13</span><div><strong>Ironwood Fitness Collective</strong><br>Small group classes with no long-term contracts.</div></li>
+  </ul>
+
+  <h2>How the Neighborhoods Connect</h2>
+  <p>Downtown sits at the center of the map and holds the largest cluster of Iowa City small businesses, so it is the easiest place to start. Everything in the downtown group is close enough to visit on one walk along the Pedestrian Mall.</p>
+  <p>The Northside, Near Southside, and Riverfront Crossings each form their own small hubs. They are a short walk, bike ride, or bus ride from downtown, which makes them good second stops once you have explored the center.</p>
+
+  <h2>Using the Map to Plan Your Day</h2>
+  <div class="card-grid">
+    <div class="card"><h3>Walk Downtown</h3><p>Pins 1 through 8 fit into a relaxed afternoon on foot. Start with coffee and end with records.</p></div>
+    <div class="card"><h3>Bike Between Areas</h3><p>The neighborhoods are close enough that a bike is often the quickest way to hop from one cluster to the next.</p></div>
+    <div class="card"><h3>Pair Your Stops</h3><p>Combine a downtown morning with a Northside bakery run, or pair a hardware errand with fabric shopping on the Near Southside.</p></div>
+  </div>
+
+  <div class="tip"><strong>Want more detail?</strong> Read our <a href="iowa-city-small-business.html">Local Culture &amp; Community overview</a> for a neighborhood-by-neighborhood tour, or see the <a href="locally-owned-stores-downtown-iowa-city.html">Downtown Stores directory</a> for the shops numbered 1 through 8.</div>
+</main>
+
+<footer>
+  <p>This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.</p>
+  <p>&copy; 2026 Linden &amp; Larch. All names, people, and details on this site are invented for a class project.</p>
+</footer>
+
+</body>
+</html>
